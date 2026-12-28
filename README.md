@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Manish Pal</h1>
-<h3 align="center">MCA Student | AI/ML Enthusiast | Python Developer</h3>
+<h3 align="center">MCA Student | AI/ML Enthusiast | Software Developer</h3>
 
 <p align="center">
   <a href="https://github.com/manishms-com">
