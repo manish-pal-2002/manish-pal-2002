@@ -24,6 +24,7 @@
 ### Programming Languages
 - Python
 - SQL
+- MongoDb
 - C (Basic)
 
 ### Libraries & Frameworks
@@ -45,6 +46,7 @@
 - Data Structures & Algorithms
 - DBMS
 - OOP
+- Network
 - Machine Learning Basics
 
 ---
